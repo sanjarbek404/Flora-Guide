@@ -1,0 +1,6 @@
+{
+  "name": "Flora",
+  "description": "Next-gen AI plant identification and cinematic care guides.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
